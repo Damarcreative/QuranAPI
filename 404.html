@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>404 | Quran API</title>
+    <meta name="description" content="The page you are looking for could not be found.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#000000">
+    <base href="/">
+    <script>
+        if (window.location.hostname.endsWith('.github.io')) {
+            document.querySelector('base').href = '/QuranAPI/';
+        }
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div class="page-wrapper">
+        <header>
+            <a href="./" class="logo-wrapper">
+                <div class="logo-circle"></div>
+                <span class="logo-text">DamarCreative</span>
+            </a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu">
+                <a href="./" class="nav-link">Home</a>
+                <a href="./quran/" class="nav-link">Quran</a>
+                <a href="./download/" class="nav-link">App</a>
+                <a href="./docs/" class="nav-link">API Docs</a>
+                <a href="./about/" class="nav-link">About</a>
+                <a href="./privacy/" class="nav-link">Privacy Policy</a>
+            </nav>
+            <div class="header-location">
+                <div><span class="location-text">City, Province</span> <span id="clock" class="clock">--:--</span></div>
+                <div class="country">Country</div>
+            </div>
+        </header>
+
+        <main class="not-found-main">
+            <p class="not-found-code" aria-hidden="true">404</p>
+            <h1 class="not-found-title">PAGE NOT <span class="accent">FOUND.</span></h1>
+            <p class="not-found-description">
+                The page may have moved, or the address may be incorrect.
+            </p>
+            <div class="not-found-actions">
+                <a href="./" class="btn-primary">Back to Home</a>
+                <a href="./quran/" class="btn-primary">Read Quran</a>
+            </div>
+        </main>
+    </div>
+
+    <footer id="footer-marquee"></footer>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

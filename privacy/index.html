@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Privacy Policy | Quran API</title>
+    <meta name="description" content="Read the current Quran API privacy policy and its previous versions.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://quran.damarcreative.my.id/privacy/">
+    <meta property="og:title" content="Privacy Policy | Quran API">
+    <meta property="og:description" content="Read the current Quran API privacy policy and its previous versions.">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <meta name="theme-color" content="#000000">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div class="page-wrapper">
+        <header>
+            <a href="../" class="logo-wrapper">
+                <div class="logo-circle"></div>
+                <span class="logo-text">DamarCreative</span>
+            </a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu">
+                <a href="../" class="nav-link">Home</a>
+                <a href="../quran/" class="nav-link">Quran</a>
+                <a href="../download/" class="nav-link">App</a>
+                <a href="../docs/" class="nav-link">API Docs</a>
+                <a href="../about/" class="nav-link">About</a>
+                <a href="../privacy/" class="nav-link active">Privacy Policy</a>
+            </nav>
+            <div class="header-location">
+                <div><span class="location-text">City, Province</span> <span id="clock" class="clock">--:--</span></div>
+                <div class="country">Country</div>
+            </div>
+        </header>
+
+        <main class="page-content">
+            <h1 class="page-title">PRIVACY <span class="accent">POLICY.</span></h1>
+            <p class="privacy-intro">
+                Read our privacy policy below. Choose your preferred language or view an earlier version at any time.
+            </p>
+
+            <div class="privacy-controls">
+                <label for="privacy-language">Language
+                    <select id="privacy-language" class="form-input" disabled>
+                        <option>Loading...</option>
+                    </select>
+                </label>
+                <label for="privacy-version">Version
+                    <select id="privacy-version" class="form-input" disabled>
+                        <option>Loading...</option>
+                    </select>
+                </label>
+                <a id="privacy-source-link" class="privacy-source-link" target="_blank" rel="noopener noreferrer"
+                    hidden>View this version on GitHub</a>
+            </div>
+
+            <p id="privacy-status" class="privacy-status" role="status" aria-live="polite">
+                Configure the GitHub repository to load the policy.
+            </p>
+            <article id="privacy-content" class="privacy-document" hidden></article>
+        </main>
+    </div>
+
+    <footer id="footer-marquee"></footer>
+    <script src="../scripts.js"></script>
+    <script src="privacy.js"></script>
+</body>
+
+</html>

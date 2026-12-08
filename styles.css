@@ -420,6 +420,154 @@ header {
     color: var(--accent-green)
 }
 
+.not-found-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: calc(100vh - var(--header-height) - 2rem);
+    padding: 3rem 0
+}
+
+.not-found-code {
+    color: var(--accent-green);
+    font-size: clamp(7rem, 22vw, 18rem);
+    font-weight: 600;
+    letter-spacing: -.09em;
+    line-height: .75
+}
+
+.not-found-title {
+    margin-top: 2rem;
+    font-size: clamp(2rem, 6vw, 5rem);
+    font-weight: 500;
+    letter-spacing: -.05em;
+    line-height: 1
+}
+
+.not-found-title .accent {
+    color: var(--accent-green)
+}
+
+.not-found-description {
+    margin-top: 1rem;
+    color: var(--text-muted)
+}
+
+.not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem
+}
+
+.privacy-intro {
+    max-width: 70ch;
+    color: var(--text-muted);
+    line-height: 1.6
+}
+
+.privacy-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 1.5rem;
+    margin: 2rem 0
+}
+
+.privacy-controls label {
+    flex: 1 1 14rem;
+    color: var(--text-muted);
+    font-size: .875rem
+}
+
+.privacy-controls .form-input {
+    display: block;
+    padding: .75rem 0;
+    background: var(--bg-color)
+}
+
+.privacy-source-link {
+    padding: .75rem 0;
+    color: var(--accent-green);
+    text-decoration: none
+}
+
+.privacy-source-link:hover {
+    text-decoration: underline
+}
+
+.privacy-status {
+    color: var(--text-muted);
+    line-height: 1.6
+}
+
+.privacy-document {
+    max-width: 75ch;
+    margin-top: 2rem;
+    color: var(--text-muted);
+    line-height: 1.75;
+    overflow-wrap: anywhere
+}
+
+.privacy-document h1,
+.privacy-document h2,
+.privacy-document h3,
+.privacy-document h4 {
+    margin: 2rem 0 .75rem;
+    color: var(--text-color);
+    line-height: 1.25
+}
+
+.privacy-document h1 {
+    font-size: 2rem
+}
+
+.privacy-document h2 {
+    font-size: 1.5rem
+}
+
+.privacy-document p,
+.privacy-document ul,
+.privacy-document ol,
+.privacy-document blockquote,
+.privacy-document table {
+    margin: 1rem 0
+}
+
+.privacy-document li {
+    margin: .35rem 0
+}
+
+.privacy-document a {
+    color: var(--accent-green)
+}
+
+.privacy-document pre,
+.privacy-document code {
+    font-family: monospace
+}
+
+.privacy-document pre {
+    overflow-x: auto;
+    padding: 1rem;
+    border: 1px solid var(--border-color)
+}
+
+.privacy-document table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse
+}
+
+.privacy-document th,
+.privacy-document td {
+    padding: .5rem .75rem;
+    border: 1px solid var(--border-color);
+    text-align: left
+}
+
 
 .about-intro p {
     color: var(--text-muted);
